@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "SOLAR: Open-Source, Anatomy-Guided Retinal Layer Segmentation Across OCT Devices and Scan Protocols"
+message: "If you use SOLAR in your research, please cite this software and the accompanying TVST manuscript."
+type: software
+authors:
+  - family-names: Khosravi
+    given-names: Pooya
+    email: pooyak@hs.uci.edu
+    affiliation: "University of California, Irvine"
+  - family-names: Kamalipour
+    given-names: Alireza
+    affiliation: "Shiley Eye Institute, University of California, San Diego"
+  - family-names: Browne
+    given-names: Andrew W.
+    affiliation: "University of California, Irvine"
+  - family-names: Xie
+    given-names: Xiaohui
+    affiliation: "University of California, Irvine"
+  - name: "MICCAI 2026 DA-OCT Challenge Group"
+repository-code: "https://github.com/pooyakhosravi/daoct"
+url: "https://huggingface.co/wusmai/daoct_retinal_seg_pooyak-weights"
+license: BSD-2-Clause
+version: "1.0.0"
+date-released: "2026-12-29"
+keywords:
+  - optical coherence tomography
+  - retinal layer segmentation
+  - domain adaptation
+  - open-source software
+  - dynamic programming
+  - PyTorch
+  - MONAI

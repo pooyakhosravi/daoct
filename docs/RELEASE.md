@@ -1,23 +1,18 @@
-# Public release checklist
+# Public Release Status
 
-- [x] Isolate the exact V14 submission without experimental variants or datasets.
-- [x] Document method, entry points and known limitations.
-- [x] Add BSD 2-Clause license text for project-owned code.
-- [ ] Confirm author names, copyright holders and affiliations.
-- [ ] Audit borrowed code and retain required starting-kit/upstream notices.
-- [x] Record the final score report separately from earlier runs in the README.
-- [ ] Request secure-server trained weights, model metadata and the optional anchor.
-- [ ] Confirm organizer authorization and terms for redistribution of weights.
-- [ ] Recover and qualify the exact runtime container/dependency environment.
-- [x] Add source integrity, syntax and synthetic model smoke checks.
-- [ ] Qualify full training and native-size inference in a fresh environment.
-- [ ] Add a documented image example with redistribution rights.
-- [ ] Coordinate repository organization and public-release timing with organizers.
-- [ ] Prepare a MONAI bundle only after metadata, preprocessing and weights are verified.
-- [ ] Confirm whether organizer plots may be placed in the public repository;
-      permission for presentation use alone is not treated as repository permission.
+## Completed for v1.0.0 Public Release
 
-Do not publish local proxy-trained checkpoints as the final challenge weights.
-Do not include the organizer plots or private source data in the code release.
-The author's private repository hosts this snapshot. Public release and any
-change in visibility should follow organizer coordination.
+- [x] Preserve exact 24-file V14 challenge submission byte-for-byte in `submission/` with SHA-256 manifest verification (`tools/verify_submission.py`).
+- [x] Document SOLAR architecture, training stages, inference, local benchmarks, and limitations (`README.md`, `docs/METHOD.md`).
+- [x] Publish BSD 2-Clause license with confirmed authors and `CITATION.cff`.
+- [x] Record official MICCAI 2026 DA-OCT Challenge hidden-test scores separately from retrospective local AI-READI v3 benchmarks.
+- [x] Host trained checkpoints (`model.pt`, `model_meta.json`, `unet_maestro2_anchor.pth`) publicly on Hugging Face (`wusmai/daoct_retinal_seg_pooyak-weights`).
+- [x] Provide tested local dependency pins (`requirements.txt`), verified RTX 4090 runtime notes (`docs/ENVIRONMENT.md`), and CPU synthetic smoke tests (`tools/smoke_model.py`).
+- [x] Include a zero-PHI synthetic B-scan generator (`examples/generate_synthetic_demo.py`) for immediate input/output verification.
+- [x] Align contributor and coding-agent guide (`AGENTS.md`) with the public release.
+
+## Governance Boundaries
+
+- Do not commit patient OCT scans, masks, DICOM metadata, or organizer-provided hidden-test plots to this repository.
+- Preprint link and archived Zenodo DOI will be added upon posting/acceptance.
+- MONAI Model Zoo / PyPI packaging remains optional future work.

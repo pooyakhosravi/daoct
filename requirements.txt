@@ -1,0 +1,9 @@
+# Tested local runtime dependencies (Python 3.12.3, NVIDIA RTX 4090)
+# Install a CUDA-matching PyTorch build first if using GPU, e.g.:
+#   pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu124
+torch==2.5.1
+monai==1.5.1
+numpy==2.2.3
+pillow==11.3.0
+scipy==1.14.1
+huggingface_hub>=0.25.0

@@ -5,20 +5,11 @@ method, updating documentation, or preparing an experiment.
 
 ## Project purpose and release status
 
-This repository contains the final DA-OCT Challenge submission for retinal
-layer segmentation across devices and acquisition protocols. The solution
-placed third, as reported by the submitting author. The final official scores
-are in `README.md`.
+This public repository hosts **SOLAR (Segmentation of OCT Layers via Anatomical Transfer)**, our third-place solution to the MICCAI 2026 DA-OCT Challenge for retinal layer segmentation across OCT devices and scan protocols. Official hidden-test scores and retrospective local AI-READI v3 benchmarks are documented in `README.md`.
 
-The submitted implementation is internally called V14 and corresponds to scored
-submission V5 in the development history. Later experiments are not part of this
-snapshot. The repository contains code and documentation, without datasets,
-organizer figures, pretrained models or trained challenge weights.
+The submitted implementation is internally called V14 and corresponds to scored submission V5 in the development history. Later experimental variants are excluded from `submission/`. Trained weights, model metadata, and the optional pre-Stage-3 fallback anchor are hosted publicly on Hugging Face (`https://huggingface.co/wusmai/daoct_retinal_seg_pooyak-weights`). No patient datasets or hidden-test organizer plots are stored in this repository.
 
-The repository is private pending organizer coordination. Do not change its
-visibility, publish weights, or create a public release without an explicit
-request. BSD 2-Clause covers project-owned code. Upstream attribution and release
-tasks are documented in `docs/PROVENANCE.md` and `docs/RELEASE.md`.
+BSD 2-Clause covers project-owned code (`LICENSE`). Provenance and release status are documented in `docs/PROVENANCE.md` and `docs/RELEASE.md`.
 
 ## First steps
 
@@ -41,11 +32,7 @@ imports. The second imports the entry points, builds the selected model and
 checks output shapes and finite gradients using random CPU tensors. Neither
 command establishes segmentation quality or reproduces full challenge training.
 
-There is no qualified fresh-install recipe, lockfile or Dockerfile yet. The
-environment document records a successful local smoke test and its package
-versions. The code imports `MedNeXt` from MONAI even when using SegResNet. A MONAI
-installation missing that export will fail at import time. Do not silently patch
-the archive or claim that an untested dependency pin reproduces the server.
+See `requirements.txt` and `docs/ENVIRONMENT.md` for the tested local Python 3.12 / PyTorch 2.5.1+cu124 / MONAI 1.5.1 environment. The code imports `MedNeXt` from MONAI even when using SegResNet, so use `monai==1.5.1` (or another MONAI build exposing that symbol). Do not silently patch the preserved `submission/` snapshot.
 
 ## Preserve the submitted snapshot
 
@@ -220,8 +207,4 @@ checkpoint files, cached embeddings or large experiment artifacts as incidental
 changes. Review staged files before pushing. Ignore rules are a safeguard, not
 proof that all staged files are safe to publish.
 
-Public-release follow-up includes author/copyright confirmation, upstream terms,
-the exact server environment, authorized final weights and organizer coordination.
-MONAI Model Zoo packaging remains pending. Local proxy-trained weights must not
-be described as final challenge weights. This is research software, without a
-validated clinical indication or dedicated fluid segmentation output.
+Trained weights are distributed separately on Hugging Face (`wusmai/daoct_retinal_seg_pooyak-weights`). Local proxy-trained weights must not be described as final challenge weights. This is research software, without a validated clinical indication or dedicated fluid segmentation output.
