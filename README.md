@@ -17,13 +17,10 @@
 
 <br>
 
-**Pooya Khosravi, MS<sup>1,2,3,\*</sup>**, **Alireza Kamalipour, MD<sup>4</sup>**, **Andrew W. Browne, MD, PhD<sup>2,3,5</sup>**, **Xiaohui Xie, PhD<sup>1</sup>**; **MICCAI 2026 DA-OCT Challenge Group**
+**Pooya Khosravi, MS<sup>1,\*</sup>**, **Alireza Kamalipour, MD<sup>2</sup>**, **Xiaohui Xie, PhD<sup>1</sup>**; **MICCAI 2026 DA-OCT Challenge Group**
 
 <sup>1</sup>Department of Computer Science, University of California, Irvine, CA, USA &nbsp;·&nbsp;
-<sup>2</sup>Department of Ophthalmology and Visual Sciences, University of California, Irvine, CA, USA<br>
-<sup>3</sup>Brunson Center for Translational Vision Research, University of California, Irvine, CA, USA &nbsp;·&nbsp;
-<sup>4</sup>Shiley Eye Institute, University of California, San Diego, CA, USA<br>
-<sup>5</sup>Department of Biomedical Engineering, University of California, Irvine, CA, USA<br>
+<sup>2</sup>Shiley Eye Institute, University of California, San Diego, CA, USA<br>
 <sup>\*</sup>Correspondence: [pooyak@hs.uci.edu](mailto:pooyak@hs.uci.edu)
 
 </div>
@@ -266,7 +263,7 @@ If you use SOLAR in your research, please cite our TVST Software Paper (machine-
 ```bibtex
 @article{khosravi2026solar,
   title     = {SOLAR: Open-Source, Anatomy-Guided Retinal Layer Segmentation Across OCT Devices and Scan Protocols},
-  author    = {Khosravi, Pooya and Kamalipour, Alireza and Browne, Andrew W. and Xie, Xiaohui and {MICCAI 2026 DA-OCT Challenge Group}},
+  author    = {Khosravi, Pooya and Kamalipour, Alireza and Xie, Xiaohui and {MICCAI 2026 DA-OCT Challenge Group}},
   journal   = {Translational Vision Science \& Technology},
   year      = {2026},
   note      = {MICCAI 2026 DA-OCT Challenge Special Issue. Preprint link coming soon},
